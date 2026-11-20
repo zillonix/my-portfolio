@@ -5,6 +5,7 @@ import { motion, useReducedMotion } from "framer-motion";
 import { ArrowDown, Download, Github, Linkedin, MapPin } from "lucide-react";
 import { profile } from "@/data/profile";
 import { Button } from "@/components/ui/Button";
+import { RotatingText } from "@/components/ui/RotatingText";
 
 export function Hero() {
   const reduceMotion = useReducedMotion();
@@ -58,6 +59,13 @@ export function Hero() {
             >
               {profile.name}
             </motion.h1>
+
+            <motion.p variants={item} className="mt-4 text-xl font-bold sm:text-2xl">
+              <RotatingText
+                items={profile.roles}
+                itemClassName="bg-gradient-to-r from-cyan-700 via-teal-700 to-emerald-700 bg-clip-text text-transparent dark:from-cyan-300 dark:via-teal-300 dark:to-emerald-300"
+              />
+            </motion.p>
 
             <motion.p
               variants={item}

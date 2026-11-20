@@ -4,6 +4,7 @@ import "@/app/globals.css";
 import { Header } from "@/components/ui/Header";
 import { Footer } from "@/components/ui/Footer";
 import { OceanWavesBackground } from "@/components/OceanWavesBackground";
+import { ScrollProgress } from "@/components/ui/ScrollProgress";
 import { profile } from "@/data/profile";
 
 const inter = Inter({
@@ -64,6 +65,7 @@ export default function RootLayout({
       </head>
       <body className={`${inter.variable} font-sans`}>
         <OceanWavesBackground />
+        <ScrollProgress />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-accent focus:px-4 focus:py-2 focus:text-accent-foreground"

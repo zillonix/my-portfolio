@@ -97,6 +97,8 @@ export interface SocialLink {
 export interface Profile {
   name: string;
   headline: string;
+  /** Short role titles cycled by the Hero's rotating text. */
+  roles: string[];
   location: string;
   email: string;
   phone: string;

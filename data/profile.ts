@@ -4,6 +4,11 @@ export const profile: Profile = {
   name: "Muhammad Zulhusni Irfan Bin Md Zulkfili",
   headline:
     "Full-Stack Web Developer building reliable systems across web, IT infrastructure, and AI logic.",
+  roles: [
+    "Full-Stack Web Developer",
+    "IT Systems & Infrastructure",
+    "AI & Logic Systems Builder",
+  ],
   location: "Petaling Jaya, Selangor, Malaysia",
   email: "zillonix2@gmail.com",
   phone: "019 302 8081",

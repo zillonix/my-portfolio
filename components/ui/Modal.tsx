@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useRef, type ReactNode } from "react";
+import { useEffect, useRef, useSyncExternalStore, type ReactNode } from "react";
+import { createPortal } from "react-dom";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { X } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -16,6 +17,10 @@ interface ModalProps {
 const FOCUSABLE =
   'a[href], button:not([disabled]), textarea, input, select, [tabindex]:not([tabindex="-1"])';
 
+// No-op store subscription: used with useSyncExternalStore to read "are we on
+// the client?" (false during SSR/hydration, true afterwards) without an effect.
+const noopSubscribe = () => () => {};
+
 /**
  * Accessible dialog: focus trap, Esc to close, overlay click to close,
  * body scroll lock, and focus restore to the trigger on close.
@@ -24,6 +29,11 @@ export function Modal({ open, onClose, title, children, className }: ModalProps)
   const panelRef = useRef<HTMLDivElement>(null);
   const previouslyFocused = useRef<HTMLElement | null>(null);
   const reduceMotion = useReducedMotion();
+  const isClient = useSyncExternalStore(
+    noopSubscribe,
+    () => true,
+    () => false,
+  );
 
   useEffect(() => {
     if (!open) return;
@@ -83,7 +93,11 @@ export function Modal({ open, onClose, title, children, className }: ModalProps)
 
   const titleId = "modal-title";
 
-  return (
+  // Portal to <body> so the fixed overlay always covers the viewport, even when
+  // an ancestor (e.g. a scroll-reveal wrapper) has a CSS transform.
+  if (!isClient) return null;
+
+  return createPortal(
     <AnimatePresence>
       {open ? (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6">
@@ -126,6 +140,7 @@ export function Modal({ open, onClose, title, children, className }: ModalProps)
           </motion.div>
         </div>
       ) : null}
-    </AnimatePresence>
+    </AnimatePresence>,
+    document.body,
   );
 }
