@@ -21,7 +21,7 @@ export function Projects() {
 
   return (
     <section id="projects" className="scroll-mt-20 border-t border-border/50">
-      <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-6xl px-4 py-14 sm:py-20 sm:px-6 lg:px-8">
         <SectionHeading
           index="03"
           eyebrow="Projects"

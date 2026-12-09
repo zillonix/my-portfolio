@@ -29,7 +29,7 @@ export function ProjectCard({ project, onOpen }: ProjectCardProps) {
       className={cn(
         // Base — glassmorphism surface
         "group relative flex h-full transform-gpu flex-col overflow-hidden rounded-2xl text-left",
-        "glass-card p-6",
+        "glass-card p-4 sm:p-6",
         "[--mx:50%] [--my:50%]",
         // Transitions
         "transition-all duration-300 ease-out",

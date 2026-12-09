@@ -31,7 +31,7 @@ export function ExperienceTimeline() {
 
   return (
     <section id="experience" className="scroll-mt-20 border-t border-border/50">
-      <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-6xl px-4 py-14 sm:py-20 sm:px-6 lg:px-8">
         <SectionHeading
           index="02"
           eyebrow="Experience"
@@ -52,7 +52,7 @@ export function ExperienceTimeline() {
               <div
                 onPointerMove={trackSpotlight}
                 className={cn(
-                  "group relative overflow-hidden rounded-2xl p-5 [--mx:50%] [--my:50%]",
+                  "group relative overflow-hidden rounded-2xl p-4 sm:p-5 [--mx:50%] [--my:50%]",
                   "glass-card",
                   "transition-all duration-300",
                   "hover:border-accent/50 hover:shadow-[0_0_0_1px_hsl(var(--accent)/0.3),0_6px_28px_hsl(var(--accent)/0.08)]",

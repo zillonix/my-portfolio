@@ -2,6 +2,7 @@ import { Download, Github, Linkedin, Mail, Phone } from "lucide-react";
 import { profile } from "@/data/profile";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Button } from "@/components/ui/Button";
+import { CopyEmailButton } from "@/components/ui/CopyEmailButton";
 
 export function Contact() {
   return (
@@ -17,13 +18,18 @@ export function Contact() {
 
         <div className="mx-auto mt-12 max-w-xl">
           <div className="flex flex-col gap-3">
-            <a
-              href={`mailto:${profile.email}`}
-              className="flex items-center gap-3 rounded-xl glass-card p-4 text-foreground transition-colors hover:border-accent/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-            >
-              <Mail className="h-5 w-5 text-accent" aria-hidden="true" />
-              <span className="text-sm">{profile.email}</span>
-            </a>
+            {/* Email row — mailto link + copy button side by side */}
+            <div className="flex items-center gap-3 rounded-xl glass-card p-4">
+              <Mail className="h-5 w-5 shrink-0 text-accent" aria-hidden="true" />
+              <a
+                href={`mailto:${profile.email}`}
+                className="min-w-0 flex-1 truncate text-sm text-foreground transition-colors hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background rounded"
+              >
+                {profile.email}
+              </a>
+              <CopyEmailButton email={profile.email} />
+            </div>
+
             <a
               href={`tel:${profile.phone.replace(/\s/g, "")}`}
               className="flex items-center gap-3 rounded-xl glass-card p-4 text-foreground transition-colors hover:border-accent/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background"
