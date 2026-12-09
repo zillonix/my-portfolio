@@ -37,7 +37,38 @@ export function Hero() {
 
   return (
     <section className="relative overflow-hidden">
-      {/* Extra Hero ambient glows — cyan top-left, indigo mid-right */}
+      {/* ── Layer 1: Engineering dot-grid ─────────────────────────────────────
+           Fine radial dot pattern at very low opacity, masked with a radial
+           ellipse so it fades toward the edges and never competes with text.
+           `bg-[size:28px_28px]` matches the global .dot-grid spacing.        ── */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 -z-10
+                   bg-[radial-gradient(#22d3ee_1px,transparent_1px)]
+                   bg-[size:28px_28px]
+                   opacity-[0.07]
+                   [mask-image:radial-gradient(ellipse_65%_55%_at_50%_40%,#000_60%,transparent_100%)]"
+      />
+
+      {/* ── Layer 2: Breathing aurora orbs ────────────────────────────────────
+           Two softly blurred colour orbs that pulse slowly behind the headline.
+           Gated behind motion-safe so reduced-motion users see a static glow.  ── */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute left-[10%] top-[15%] -z-10
+                   h-[380px] w-[380px] rounded-full
+                   bg-cyan-500/10 blur-3xl
+                   motion-safe:animate-[aurora-breathe_8s_ease-in-out_infinite]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute left-[30%] top-[25%] -z-10
+                   h-[300px] w-[300px] rounded-full
+                   bg-teal-500/10 blur-3xl
+                   motion-safe:animate-[aurora-breathe_8s_ease-in-out_infinite_2.5s]"
+      />
+
+      {/* ── Existing ambient glows (cyan top-left, indigo mid-right) ── */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -left-40 -top-40 h-[520px] w-[520px] rounded-full

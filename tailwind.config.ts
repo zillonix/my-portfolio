@@ -45,6 +45,10 @@ const config: Config = {
           "0%, 100%": { opacity: "0.5" },
           "50%": { opacity: "1" },
         },
+        "aurora-breathe": {
+          "0%, 100%": { opacity: "0.5", transform: "scale(1)" },
+          "50%":       { opacity: "1",   transform: "scale(1.12)" },
+        },
       },
       animation: {
         "fade-up": "fade-up 0.5s ease-out forwards",
