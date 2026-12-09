@@ -26,8 +26,10 @@ export const certifications: Certification[] = [
   {
     id: "ccna-intro-networks",
     name: "CCNA: Introduction to Networks",
-    issuer: "Cisco",
+    issuer: "Cisco Networking Academy",
     year: "2025",
+    description:
+      "Completed foundational training in network architecture, IP addressing (IPv4/IPv6), Ethernet switching, router configuration, and core network security protocols.",
     certificateImage: "/images/sijil%20cisco.jpeg",
     certificateImageAlt:
       "Cisco CCNA Introduction to Networks certificate",
