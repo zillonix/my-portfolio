@@ -70,23 +70,28 @@ export function Certifications() {
                   {/* ── Certificate / event image thumbnail ── */}
                   {hasImage && previewSrc ? (
                     <div className="relative overflow-hidden">
-                      {/* Aspect ratio: landscape for certs, cinematic for event photos */}
                       <div
                         className={cn(
                           "relative w-full overflow-hidden",
                           cert.certificateImage
-                            ? "aspect-[3/2]"   // landscape cert thumbnail
-                            : "aspect-[21/9]", // event photo banner
+                            ? "aspect-[3/2] bg-slate-950/60" // cert doc — dark glass backdrop
+                            : "aspect-[21/9]",               // event photo banner
                         )}
                       >
                         <Image
                           src={previewSrc}
                           alt={previewAlt}
                           fill
-                          sizes="(min-width: 640px) 50vw, 100vw"
+                          quality={90}
+                          sizes="(max-width: 768px) 100vw, 450px"
                           className={cn(
-                            "object-cover transition-transform duration-500 ease-out",
+                            "transition-transform duration-500 ease-out",
                             "motion-safe:group-hover:scale-105",
+                            // Cert docs: contain so portrait/landscape both show fully.
+                            // Event photos: cover for a full-bleed banner effect.
+                            cert.certificateImage
+                              ? "object-contain p-2"
+                              : "object-cover",
                           )}
                         />
 
