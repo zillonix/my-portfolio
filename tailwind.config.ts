@@ -20,6 +20,7 @@ const config: Config = {
       },
       fontFamily: {
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],
+        mono: ["var(--font-mono)", "ui-monospace", "SFMono-Regular", "monospace"],
       },
       keyframes: {
         "fade-up": {
@@ -40,12 +41,17 @@ const config: Config = {
           "0%, 100%": { transform: "translate3d(0, 0, 0) scale(1.02)" },
           "50%": { transform: "translate3d(4%, -6%, 0) scale(0.94)" },
         },
+        "glow-pulse": {
+          "0%, 100%": { opacity: "0.5" },
+          "50%": { opacity: "1" },
+        },
       },
       animation: {
         "fade-up": "fade-up 0.5s ease-out forwards",
         "drift-a": "drift-a 24s ease-in-out infinite",
         "drift-b": "drift-b 30s ease-in-out infinite",
         "drift-c": "drift-c 36s ease-in-out infinite",
+        "glow-pulse": "glow-pulse 3s ease-in-out infinite",
       },
     },
   },

@@ -5,9 +5,10 @@ import { Button } from "@/components/ui/Button";
 
 export function Contact() {
   return (
-    <section id="contact" className="scroll-mt-20 border-t border-border">
+    <section id="contact" className="scroll-mt-20 border-t border-border/50">
       <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
         <SectionHeading
+          index="07"
           eyebrow="Contact"
           title="Let's work together"
           description="Open to full-stack, IT support, and junior engineering roles. The fastest way to reach me is email."
@@ -18,14 +19,14 @@ export function Contact() {
           <div className="flex flex-col gap-3">
             <a
               href={`mailto:${profile.email}`}
-              className="flex items-center gap-3 rounded-xl border border-border bg-card p-4 text-foreground transition-colors hover:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+              className="flex items-center gap-3 rounded-xl glass-card p-4 text-foreground transition-colors hover:border-accent/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background"
             >
               <Mail className="h-5 w-5 text-accent" aria-hidden="true" />
               <span className="text-sm">{profile.email}</span>
             </a>
             <a
               href={`tel:${profile.phone.replace(/\s/g, "")}`}
-              className="flex items-center gap-3 rounded-xl border border-border bg-card p-4 text-foreground transition-colors hover:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+              className="flex items-center gap-3 rounded-xl glass-card p-4 text-foreground transition-colors hover:border-accent/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background"
             >
               <Phone className="h-5 w-5 text-accent" aria-hidden="true" />
               <span className="text-sm">{profile.phone}</span>

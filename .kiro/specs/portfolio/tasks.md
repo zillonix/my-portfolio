@@ -43,6 +43,7 @@ Atomic, phased implementation plan. Each item is independently verifiable. Check
 - [x] 4.6 `Certifications.tsx` — cert list.
 - [x] 4.7 `Contact.tsx` — contact links + CV download.
 - [x] 4.8 `app/page.tsx` — compose all sections in IA order.
+- [x] 4.9 `components/ui/AiQuickAsk.tsx` — client-side terminal widget with 4 preset prompts, typewriter-animated output, `aria-live` region, and `prefers-reduced-motion` support. Inserted in `app/page.tsx` after Hero.
 
 ## Phase 5 — Interactive Case Study & Project Modals
 - [x] 5.1 Project detail modal — description, highlights, stack, links.

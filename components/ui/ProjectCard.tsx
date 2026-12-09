@@ -9,7 +9,6 @@ import { trackSpotlight } from "@/lib/spotlight";
 
 interface ProjectCardProps {
   project: Project;
-  /** Invoked when the card is activated (opens the detail modal). */
   onOpen: (id: string) => void;
 }
 
@@ -20,11 +19,6 @@ const categoryLabel: Record<Project["category"], string> = {
   cloud: "Cloud",
 };
 
-/**
- * Clickable project card with a cursor-following spotlight. The modal and open
- * state are owned by the parent section; this component only reports
- * activation.
- */
 export function ProjectCard({ project, onOpen }: ProjectCardProps) {
   return (
     <button
@@ -33,10 +27,16 @@ export function ProjectCard({ project, onOpen }: ProjectCardProps) {
       onPointerMove={trackSpotlight}
       aria-haspopup="dialog"
       className={cn(
-        "group relative flex h-full transform-gpu flex-col overflow-hidden rounded-2xl border border-border bg-card p-6 text-left [--mx:50%] [--my:50%]",
+        // Base — glassmorphism surface
+        "group relative flex h-full transform-gpu flex-col overflow-hidden rounded-2xl text-left",
+        "glass-card p-6",
+        "[--mx:50%] [--my:50%]",
+        // Transitions
         "transition-all duration-300 ease-out",
-        "hover:border-accent hover:shadow-lg hover:shadow-accent/10",
+        // Hover — glow border + lift
+        "hover:border-accent/60 hover:shadow-[0_0_0_1px_hsl(var(--accent)/0.4),0_8px_32px_hsl(var(--accent)/0.12)]",
         "motion-safe:hover:-translate-y-1.5",
+        // Focus
         "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background",
       )}
     >
@@ -44,7 +44,7 @@ export function ProjectCard({ project, onOpen }: ProjectCardProps) {
 
       <div className="relative flex flex-1 flex-col">
         <div className="mb-3 flex items-center justify-between gap-3">
-          <span className="text-xs font-semibold uppercase tracking-wider text-accent">
+          <span className="font-mono text-xs font-semibold uppercase tracking-widest text-accent">
             {categoryLabel[project.category]}
           </span>
           <ArrowUpRight

@@ -1,12 +1,15 @@
 import { cn } from "@/lib/utils";
 
 interface SectionHeadingProps {
-  /** Small label above the title. */
+  /** Small label above the title — e.g. "Experience". */
   eyebrow?: string;
+  /**
+   * Optional section index shown in monospace before the eyebrow label.
+   * e.g. passing "01" renders "01 // Experience".
+   */
+  index?: string;
   title: string;
   description?: string;
-  /** HTML id for anchor navigation (rendered on the wrapper). */
-  id?: string;
   className?: string;
   align?: "left" | "center";
 }
@@ -14,6 +17,7 @@ interface SectionHeadingProps {
 /** Consistent section title block used across all page sections. */
 export function SectionHeading({
   eyebrow,
+  index,
   title,
   description,
   className,
@@ -27,8 +31,11 @@ export function SectionHeading({
         className,
       )}
     >
-      {eyebrow ? (
-        <p className="mb-2 text-sm font-semibold uppercase tracking-wider text-accent">
+      {(eyebrow ?? index) ? (
+        <p className="mb-2 flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-accent">
+          {index ? (
+            <span className="font-mono opacity-60">{index}{" //"}</span>
+          ) : null}
           {eyebrow}
         </p>
       ) : null}
@@ -36,7 +43,7 @@ export function SectionHeading({
         {title}
       </h2>
       {description ? (
-        <p className="mt-4 text-base leading-relaxed text-slate-700 dark:text-slate-300">
+        <p className="mt-4 text-base leading-relaxed text-muted-foreground">
           {description}
         </p>
       ) : null}

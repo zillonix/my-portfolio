@@ -6,9 +6,10 @@ import { cn } from "@/lib/utils";
 
 export function Certifications() {
   return (
-    <section id="certifications" className="scroll-mt-20 border-t border-border">
+    <section id="certifications" className="scroll-mt-20 border-t border-border/50">
       <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
         <SectionHeading
+          index="06"
           eyebrow="Certifications"
           title="Training & credentials"
         />
@@ -22,8 +23,7 @@ export function Certifications() {
               <div
                 key={cert.id}
                 className={cn(
-                  "group overflow-hidden rounded-2xl border border-border bg-card transition-all duration-300 ease-out hover:border-accent hover:shadow-lg hover:shadow-accent/10",
-                  // Rich cards (with image/details) span the full row.
+                  "group overflow-hidden rounded-2xl glass-card transition-all duration-300 ease-out hover:border-accent/50 hover:shadow-[0_0_0_1px_hsl(var(--accent)/0.3),0_8px_32px_hsl(var(--accent)/0.08)]",
                   isRich ? "sm:col-span-2" : "",
                 )}
               >

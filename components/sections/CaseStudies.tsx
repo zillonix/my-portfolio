@@ -20,9 +20,10 @@ export function CaseStudies() {
   const active = caseStudies.find((c) => c.id === activeId) ?? null;
 
   return (
-    <section id="case-studies" className="scroll-mt-20 border-t border-border">
+    <section id="case-studies" className="scroll-mt-20 border-t border-border/50">
       <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
         <SectionHeading
+          index="05"
           eyebrow="Case Studies"
           title="Research & analysis"
           description="Academic work that shows how I reason about security, ethics, and user experience."
@@ -39,7 +40,7 @@ export function CaseStudies() {
                 onClick={() => setActiveId(study.id)}
                 onPointerMove={trackSpotlight}
                 aria-haspopup="dialog"
-                className="group relative flex h-full transform-gpu flex-col overflow-hidden rounded-2xl border border-border bg-card p-6 text-left transition-all duration-300 ease-out [--mx:50%] [--my:50%] hover:border-accent hover:shadow-lg hover:shadow-accent/10 motion-safe:hover:-translate-y-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+                className="group relative flex h-full transform-gpu flex-col overflow-hidden rounded-2xl glass-card p-6 text-left transition-all duration-300 ease-out [--mx:50%] [--my:50%] hover:border-accent/50 hover:shadow-[0_0_0_1px_hsl(var(--accent)/0.3),0_8px_32px_hsl(var(--accent)/0.08)] motion-safe:hover:-translate-y-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background"
               >
                 <SpotlightOverlay />
                 <div className="relative flex flex-1 flex-col">

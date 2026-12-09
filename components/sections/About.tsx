@@ -26,15 +26,16 @@ const pillars = [
 
 export function About() {
   return (
-    <section id="about" className="scroll-mt-20 border-t border-border">
+    <section id="about" className="scroll-mt-20 border-t border-border/50">
       <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
         <SectionHeading
+          index="01"
           eyebrow="About"
           title="A builder who keeps systems running"
           description={profile.summary}
         />
 
-        <div className="group mt-8 grid gap-6 overflow-hidden rounded-2xl border border-border bg-card transition-all duration-300 ease-out hover:border-accent hover:shadow-lg hover:shadow-accent/10 md:grid-cols-2">
+        <div className="group mt-8 grid gap-6 overflow-hidden rounded-2xl glass-card transition-all duration-300 ease-out hover:border-accent/50 hover:shadow-[0_0_0_1px_hsl(var(--accent)/0.3),0_8px_32px_hsl(var(--accent)/0.08)] md:grid-cols-2">
           <div className="relative min-h-[14rem] overflow-hidden md:min-h-full">
             <Image
               src="/images/study-uptm.jpg"
@@ -52,10 +53,10 @@ export function About() {
             <p className="text-lg font-semibold text-foreground">
               {profile.education.credential}
             </p>
-            <p className="text-sm text-slate-700 dark:text-slate-300">
+            <p className="text-sm text-muted-foreground">
               {profile.education.institution}
             </p>
-            <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+            <p className="text-sm leading-relaxed text-muted-foreground">
               Majoring in {profile.education.focus}.
             </p>
           </div>
@@ -65,13 +66,13 @@ export function About() {
           {pillars.map((pillar) => (
             <div
               key={pillar.title}
-              className="rounded-2xl border border-border bg-card p-6"
+              className="rounded-2xl glass-card p-6"
             >
               <pillar.icon className="h-6 w-6 text-accent" aria-hidden="true" />
               <h3 className="mt-4 text-lg font-semibold text-foreground">
                 {pillar.title}
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 {pillar.description}
               </p>
             </div>
