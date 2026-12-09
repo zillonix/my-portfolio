@@ -25,7 +25,7 @@ export default function Image() {
           display: "flex",
           flexDirection: "column",
           alignItems: "flex-start",
-          justifyContent: "space-between",
+          justifyContent: "flex-end",
           backgroundColor: "#090D16",
           padding: "72px 80px",
           fontFamily: "Geist",
@@ -108,8 +108,24 @@ export default function Image() {
           }}
         />
 
-        {/* ── Main content ── */}
-        <div style={{ display: "flex", flexDirection: "column", gap: 0 }}>
+        {/* ── Main content — centred in the 600px safe zone ──
+             WhatsApp square-crops the centre 630×630 of the 1200×630 banner
+             (roughly x=285–915). Pinning the block at left=300, width=600
+             keeps all text at least 15px inside that safe window.          ── */}
+        <div
+          style={{
+            position: "absolute",
+            left: 300,
+            top: 0,
+            width: 600,
+            height: 630,
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            justifyContent: "center",
+            textAlign: "center",
+          }}
+        >
           {/* Status pill */}
           <div
             style={{
@@ -119,7 +135,6 @@ export default function Image() {
               marginBottom: 36,
             }}
           >
-            {/* Pulse dot */}
             <div
               style={{
                 width: 10,
@@ -146,7 +161,7 @@ export default function Image() {
           {/* Name */}
           <span
             style={{
-              fontSize: 68,
+              fontSize: 72,
               fontWeight: 700,
               letterSpacing: "-0.02em",
               lineHeight: 1.05,
@@ -155,20 +170,21 @@ export default function Image() {
               color: "transparent",
             }}
           >
-            Muhammad Zulhusni Irfan
+            Zulhusni Irfan
           </span>
 
           {/* Role subtitle */}
           <span
             style={{
               marginTop: 20,
-              fontSize: 26,
+              fontSize: 22,
               fontWeight: 400,
               color: "#94A3B8",
               letterSpacing: "0.01em",
+              lineHeight: 1.5,
             }}
           >
-            Full-Stack &amp; WordPress Developer · AI Workflow Automation
+            Full-Stack &amp; WordPress Developer{"\n"}AI Workflow Automation
           </span>
         </div>
 
