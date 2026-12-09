@@ -51,6 +51,7 @@ Atomic, phased implementation plan. Each item is independently verifiable. Check
 - [x] 5.2 `CaseStudies.tsx` — research cards opening detail modals (Uber, Shopee).
 - [x] 5.3 Single-active-id pattern; Esc/overlay close; focus restore verified.
 - [x] 5.4 Gate modal animations behind `prefers-reduced-motion`.
+- [x] 5.5 `components/ui/CertModal.tsx` — glassmorphism certificate lightbox; `object-contain` image display for both landscape and portrait formats; full focus trap, Esc/overlay close, scroll-lock, `prefers-reduced-motion` guard; wired into `Certifications.tsx`.
 
 ## Phase 6 — Assets & Content Integrity
 - [ ] 6.1 Add CV PDF to `public/cv/` and reference via `profile.cvPath`. _(Path wired; drop the PDF per public/cv/README.md.)_

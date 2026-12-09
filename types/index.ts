@@ -70,10 +70,14 @@ export interface Certification {
   description?: string;
   /** Optional focus areas / session breakdown (e.g. talk + workshop titles). */
   focusAreas?: string[];
-  /** Optional image asset path under /public (e.g. "/images/foo.jpg"). */
+  /** Optional event/group photo shown as a card banner. */
   image?: string;
-  /** Optional alt text for the image; required when `image` is set. */
+  /** Alt text for the event photo; required when `image` is set. */
   imageAlt?: string;
+  /** Optional certificate document image shown in the lightbox. */
+  certificateImage?: string;
+  /** Alt text for the certificate document; required when `certificateImage` is set. */
+  certificateImageAlt?: string;
 }
 
 export type CaseStudyField = "cybersecurity" | "ux";

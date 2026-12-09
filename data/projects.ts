@@ -27,6 +27,27 @@ export const projects: Project[] = [
     collaborators: "Jabatan Agama Islam Selangor",
   },
   {
+    id: "kitly-studio-management",
+    title: "Kitly — AI-Orchestrated Studio Management App",
+    category: "mobile",
+    summary:
+      "Flutter app combining intelligent studio scheduling with a camera-based QR/barcode scanner for streamlined studio and asset tracking.",
+    description:
+      "An innovation project that merges intelligent studio scheduling with AI-driven orchestration and a built-in camera QR/barcode equipment scanner. Kitly is designed to give studio managers a single interface for booking management, asset tracking, and equipment check-in/check-out — with AI automation handling conflict resolution, reminders, and operational reporting in the background.",
+    highlights: [
+      "Camera-based QR and barcode scanner for real-time equipment check-in and check-out.",
+      "AI-orchestrated scheduling that detects conflicts and suggests optimal booking slots.",
+      "Firebase-backed asset registry with live sync across devices.",
+      "Clean mobile-first UI built with Flutter for iOS and Android.",
+    ],
+    stack: ["Flutter", "Firebase", "AI Integration", "Camera QR Scanner"],
+    links: [
+      // GitHub URL to be added — paste the repo href value here when ready:
+      // { label: "GitHub", href: "https://github.com/...", kind: "github" },
+    ],
+    featured: true,
+  },
+  {
     id: "medical-diagnosis-expert-system",
     title: "Medical Diagnosis & Treatment Expert System",
     category: "ai",
