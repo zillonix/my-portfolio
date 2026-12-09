@@ -28,6 +28,13 @@ export function NavLinks() {
   const drawerRef             = useRef<HTMLDivElement>(null);
   const triggerRef            = useRef<HTMLButtonElement>(null);
 
+  /* ── Strip #top hash on initial page load ── */
+  useEffect(() => {
+    if (window.location.hash === "#top") {
+      window.history.replaceState(null, "", "/");
+    }
+  }, []);
+
   /* ── Scroll-spy ── */
   useEffect(() => {
     const ids      = navItems.map((item) => item.href.slice(1));

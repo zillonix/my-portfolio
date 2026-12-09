@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { BrandLink } from "@/components/ui/BrandLink";
 import { NavLinks } from "@/components/ui/NavLinks";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 
@@ -10,12 +10,7 @@ export function Header() {
         aria-label="Primary"
         className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8"
       >
-        <Link
-          href="#top"
-          className="rounded-md text-sm font-bold tracking-tight text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-        >
-          Zulhusni Irfan
-        </Link>
+        <BrandLink />
 
         {/* Right side: desktop nav links + theme toggle + mobile hamburger */}
         <div className="flex items-center gap-2">

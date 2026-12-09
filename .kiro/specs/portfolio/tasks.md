@@ -45,6 +45,7 @@ Atomic, phased implementation plan. Each item is independently verifiable. Check
 - [x] 4.8 `app/page.tsx` — compose all sections in IA order.
 - [x] 4.9 `components/ui/AiQuickAsk.tsx` — client-side terminal widget with 4 preset prompts, typewriter-animated output, `aria-live` region, and `prefers-reduced-motion` support. Inserted in `app/page.tsx` after Hero.
 - [x] 4.10 `components/ui/CopyEmailButton.tsx` — client component; one-click clipboard copy with 2-second "Copied!" confirmation state, checkmark icon, `aria-live` announcement, and accessible focus ring.
+- [x] 4.11 `components/ui/BrandLink.tsx` — client component; brand logo link that smoothly scrolls to top, suppresses `#top` hash via `history.replaceState`, and respects `prefers-reduced-motion` for the scroll behaviour.
 
 ## Phase 5 — Interactive Case Study & Project Modals
 - [x] 5.1 Project detail modal — description, highlights, stack, links.

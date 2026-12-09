@@ -20,7 +20,7 @@ export function ScrollProgress() {
   return (
     <motion.div
       aria-hidden="true"
-      className="pointer-events-none fixed inset-x-0 top-0 z-50 h-0.5 origin-left transform-gpu bg-gradient-to-r from-cyan-400 via-teal-400 to-emerald-400"
+      className="pointer-events-none fixed inset-x-0 top-16 z-40 h-0.5 origin-left transform-gpu bg-gradient-to-r from-cyan-400 via-teal-400 to-emerald-400"
       style={{ scaleX: reduceMotion ? scrollYProgress : smoothProgress }}
     />
   );

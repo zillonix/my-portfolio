@@ -88,7 +88,7 @@ export default function RootLayout({
         >
           Skip to content
         </a>
-        <div id="top" />
+        <div id="top" aria-hidden="true" />
         <Header />
         <main id="main">{children}</main>
         <Footer />
