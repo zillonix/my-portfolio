@@ -122,18 +122,17 @@ export function CertModal({ cert, onClose }: CertModalProps) {
             </div>
 
             {/* Certificate image — object-contain handles both orientations */}
-            <div className="relative flex max-h-[75vh] min-h-[260px] items-center justify-center bg-black/30 p-4 sm:p-6">
+            <div className="relative flex h-[55vh] md:h-[65vh] items-center justify-center bg-black/30">
               {cert.certificateImage ? (
-                <div className="relative h-full w-full" style={{ minHeight: 240 }}>
-                  <Image
-                    src={cert.certificateImage}
-                    alt={cert.certificateImageAlt ?? cert.name}
-                    fill
-                    sizes="(min-width: 1024px) 896px, 95vw"
-                    className="object-contain"
-                    priority
-                  />
-                </div>
+                <Image
+                  src={cert.certificateImage}
+                  alt={cert.certificateImageAlt ?? cert.name}
+                  fill
+                  quality={95}
+                  sizes="(max-width: 1024px) 95vw, 900px"
+                  className="object-contain"
+                  priority
+                />
               ) : null}
             </div>
 
