@@ -23,9 +23,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const SITE_URL = "https://zulhusni.org";
-const SITE_TITLE = "Zulhusni Irfan | Software Developer";
+const SITE_TITLE = "Zulhusni Irfan | Full-Stack Developer & AI Automation";
 const SITE_DESCRIPTION =
-  "Portfolio of Zulhusni Irfan - Full-Stack Web Developer specializing in web applications, IT infrastructure, and AI solutions.";
+  "Full-Stack & WordPress Developer building reliable web systems, IT infrastructure, and AI workflow automations. Based in Malaysia.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -36,6 +36,9 @@ export const metadata: Metadata = {
     "web developer",
     "software engineer",
     "full-stack developer",
+    "WordPress developer",
+    "AI automation",
+    "Make.com",
     "Malaysia",
     "Next.js",
     "Laravel",
@@ -50,8 +53,14 @@ export const metadata: Metadata = {
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
     url: SITE_URL,
-    siteName: SITE_TITLE,
+    siteName: "Zulhusni Irfan Portfolio",
+    locale: "en_US",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
   },
 };
 
