@@ -17,9 +17,11 @@ export function Header() {
           Zulhusni Irfan
         </Link>
 
-        <NavLinks />
-
-        <ThemeToggle />
+        {/* Right side: desktop nav links + theme toggle + mobile hamburger */}
+        <div className="flex items-center gap-2">
+          <NavLinks />
+          <ThemeToggle />
+        </div>
       </nav>
     </header>
   );
