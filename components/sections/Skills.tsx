@@ -41,14 +41,16 @@ export function Skills() {
                     className="flex items-center justify-between gap-3"
                   >
                     <span className="text-sm text-foreground">{skill.name}</span>
-                    <span
-                      className={cn(
-                        "rounded-md border px-2 py-0.5 text-xs font-medium",
-                        levelStyles[skill.level],
-                      )}
-                    >
-                      {levelLabel[skill.level]}
-                    </span>
+                    {skill.level !== "advanced" && (
+                      <span
+                        className={cn(
+                          "rounded-md border px-2 py-0.5 text-xs font-medium",
+                          levelStyles[skill.level],
+                        )}
+                      >
+                        {levelLabel[skill.level]}
+                      </span>
+                    )}
                   </li>
                 ))}
               </ul>

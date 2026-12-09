@@ -6,6 +6,7 @@ import { experience } from "@/data/experience";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 const typeLabel: Record<ExperienceType, string> = {
+  "full-time": "Full-Time",
   internship: "Internship",
   operations: "Operations",
   academic: "Academic",

@@ -14,6 +14,7 @@ export const skillGroups: SkillGroup[] = [
       { name: "Python", level: "advanced" },
       { name: "Flutter & Dart", level: "advanced" },
       { name: "Firebase", level: "advanced" },
+      { name: "WordPress", level: "advanced" },
     ],
   },
   {
@@ -31,8 +32,10 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     id: "ai-logic",
-    label: "AI & Logic",
+    label: "AI, Automation & Logic",
     skills: [
+      { name: "Make.com (Workflow Automation)", level: "advanced" },
+      { name: "API & Webhook Integration", level: "advanced" },
       { name: "SWI-Prolog", level: "advanced" },
       { name: "Logic Programming", level: "advanced" },
       { name: "Knowledge Engineering", level: "advanced" },

@@ -33,7 +33,7 @@ export interface Project {
   collaborators?: string;
 }
 
-export type ExperienceType = "internship" | "operations" | "academic";
+export type ExperienceType = "internship" | "operations" | "academic" | "full-time";
 
 export interface ExperienceItem {
   id: string;

@@ -3,7 +3,7 @@ import type { Profile } from "@/types";
 export const profile: Profile = {
   name: "Muhammad Zulhusni Irfan Bin Md Zulkfili",
   headline:
-    "Full-Stack Web Developer building reliable systems across web, IT infrastructure, and AI logic.",
+    "Full-Stack & WordPress Developer building reliable web systems, IT infrastructure, and AI workflow automations.",
   roles: [
     "Full-Stack Web Developer",
     "IT Systems & Infrastructure",
