@@ -147,4 +147,10 @@
   .ping-slow {
     animation: ping-slow 2s cubic-bezier(0, 0, 0.2, 1) infinite;
   }
+
+  /* Toast progress bar — drains from full width to zero */
+  @keyframes toast-drain {
+    from { width: 100%; }
+    to   { width: 0%; }
+  }
 }

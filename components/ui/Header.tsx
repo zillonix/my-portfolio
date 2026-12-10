@@ -1,6 +1,7 @@
 import { BrandLink } from "@/components/ui/BrandLink";
 import { NavLinks } from "@/components/ui/NavLinks";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
+import { CommandPaletteTrigger } from "@/components/ui/CommandPaletteProvider";
 
 /** Sticky site header with scroll-spy anchor navigation and the theme toggle. */
 export function Header() {
@@ -12,9 +13,10 @@ export function Header() {
       >
         <BrandLink />
 
-        {/* Right side: desktop nav links + theme toggle + mobile hamburger */}
+        {/* Right side: desktop nav links + ⌘K badge + theme toggle + mobile hamburger */}
         <div className="flex items-center gap-2">
           <NavLinks />
+          <CommandPaletteTrigger />
           <ThemeToggle />
         </div>
       </nav>

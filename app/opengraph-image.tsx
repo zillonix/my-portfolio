@@ -184,7 +184,7 @@ export default function Image() {
               lineHeight: 1.5,
             }}
           >
-            Full-Stack &amp; WordPress Developer{"\n"}AI Workflow Automation
+            Full-Stack Developer &amp; AI Automation
           </span>
         </div>
 

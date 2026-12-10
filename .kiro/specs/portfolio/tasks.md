@@ -66,6 +66,12 @@ Atomic, phased implementation plan. Each item is independently verifiable. Check
 - [x] 7.4 `next build` production build clean; no console errors. _(Build passed: TSC + ESLint clean, static prerender, 162 kB First Load JS.)_
 - [ ] 7.5 Lighthouse budgets met (Perf ≥ 95, A11y 100, BP ≥ 95, SEO ≥ 95). _(Run after deploy/local serve.)_
 
+## Phase 9 — Engineering Polish
+- [x] 9.1 `components/ui/CommandPalette.tsx` — `Cmd/Ctrl+K` command palette; arrow-key navigation; section jump, copy email, download CV, open GitHub/LinkedIn actions; focus trap, Esc/backdrop close; obsidian glassmorphic surface; `prefers-reduced-motion` guard.
+- [x] 9.2 Wire `⌘K` / `Ctrl K` badge trigger into desktop navbar (`Header.tsx` via `CommandPaletteProvider` + `CommandPaletteTrigger`); global keydown listener in `CommandPaletteProvider` mounted in `app/layout.tsx`.
+- [x] 9.3 `app/opengraph-image.tsx` — role subtitle updated to "Full-Stack Developer & AI Automation"; no static `openGraph.images` override in `layout.tsx` to conflict.
+- [x] 9.4 `components/ui/BackToTop.tsx` — fixed bottom-right floating button; fades in after 500 px scroll; smooth scroll-to-top; `prefers-reduced-motion` guard; mounted into `app/layout.tsx` after `<Footer />`.
+
 ## Phase 8 — Deployment Validation
 - [ ] 8.1 Configure deploy (Vercel/Netlify); set any build env.
 - [ ] 8.2 Deploy preview; verify all repo links, CV download, and images in production.
