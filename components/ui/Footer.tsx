@@ -9,9 +9,18 @@ export function Footer() {
   return (
     <footer className="border-t border-border">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 py-8 sm:flex-row sm:px-6 lg:px-8">
-        <p className="text-sm text-muted-foreground">
-          © {year} {profile.name}. All rights reserved.
-        </p>
+        <div className="flex flex-col items-center gap-1 sm:items-start">
+          <p className="flex items-center gap-2 text-xs text-accent/80">
+            <span className="relative flex h-1.5 w-1.5" aria-hidden="true">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
+              <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-accent" />
+            </span>
+            Open to Full-Stack Development &amp; AI Automation opportunities · Kuala Lumpur, Malaysia
+          </p>
+          <p className="text-sm text-muted-foreground">
+            © {year} {profile.name}. All rights reserved.
+          </p>
+        </div>
         <div className="flex items-center gap-4">
           <Link
             href={profile.github}
